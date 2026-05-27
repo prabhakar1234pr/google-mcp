@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+build/
+
+# Google OAuth secrets — NEVER commit these
+credentials.json
+token.json
+
+# Environment variables
+.env
+.env.local
+
+# PDF files (resumes etc.)
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+npm-debug.log*
